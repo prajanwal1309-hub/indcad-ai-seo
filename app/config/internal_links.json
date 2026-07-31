@@ -1,0 +1,25 @@
+{
+  "_comment": "Keys are the keyword/phrase to detect in generated content (case-insensitive, whole-word match). Values are the destination URL. Order matters: longer/more specific phrases should appear before shorter ones so they match first.",
+  "links": [
+    { "keyword": "CRS calculator", "url": "https://indcad.com/crs-calculator", "max_per_article": 1 },
+    { "keyword": "CRS score", "url": "https://indcad.com/crs-calculator", "max_per_article": 1 },
+    { "keyword": "NOC finder", "url": "https://indcad.com/noc-finder", "max_per_article": 1 },
+    { "keyword": "NOC code", "url": "https://indcad.com/noc-finder", "max_per_article": 1 },
+    { "keyword": "Express Entry", "url": "https://indcad.com/express-entry", "max_per_article": 1 },
+    { "keyword": "Provincial Nominee Program", "url": "https://indcad.com/pnp", "max_per_article": 1 },
+    { "keyword": "Ontario Immigrant Nominee Program", "url": "https://indcad.com/ontario", "max_per_article": 1 },
+    { "keyword": "Ontario", "url": "https://indcad.com/ontario", "max_per_article": 1 },
+    { "keyword": "British Columbia PNP", "url": "https://indcad.com/british-columbia", "max_per_article": 1 },
+    { "keyword": "Alberta Advantage Immigration Program", "url": "https://indcad.com/alberta", "max_per_article": 1 },
+    { "keyword": "Saskatchewan Immigrant Nominee Program", "url": "https://indcad.com/saskatchewan", "max_per_article": 1 },
+    { "keyword": "Manitoba Provincial Nominee Program", "url": "https://indcad.com/manitoba", "max_per_article": 1 },
+    { "keyword": "IELTS", "url": "https://indcad.com/ielts", "max_per_article": 1 },
+    { "keyword": "French language test", "url": "https://indcad.com/french-language-tests", "max_per_article": 1 },
+    { "keyword": "study permit", "url": "https://indcad.com/study-permit", "max_per_article": 1 },
+    { "keyword": "work permit", "url": "https://indcad.com/work-permit", "max_per_article": 1 },
+    { "keyword": "LMIA", "url": "https://indcad.com/lmia", "max_per_article": 1 },
+    { "keyword": "PGWP", "url": "https://indcad.com/pgwp", "max_per_article": 1 },
+    { "keyword": "visitor visa", "url": "https://indcad.com/visitor-visa", "max_per_article": 1 },
+    { "keyword": "permanent residence", "url": "https://indcad.com/pr-pathways", "max_per_article": 1 }
+  ]
+}

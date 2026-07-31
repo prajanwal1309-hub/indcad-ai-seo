@@ -1,0 +1,42 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: indcad_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: indcad
+      POSTGRES_PASSWORD: indcad
+      POSTGRES_DB: indcad_seo
+    ports:
+      - "5432:5432"
+    volumes:
+      - indcad_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U indcad -d indcad_seo"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    container_name: indcad_app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://indcad:indcad@db:5432/indcad_seo
+      PORT: 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./logs:/app/logs
+      - ./generated_images:/app/generated_images
+      - ./secrets:/app/secrets
+
+volumes:
+  indcad_pg_data:

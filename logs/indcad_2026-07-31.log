@@ -1,0 +1,233 @@
+2026-07-31 04:26:27 | INFO     | main:lifespan:25 - [Startup] INDCAD AI SEO Platform starting in 'development' environment.
+2026-07-31 04:26:27 | INFO     | app.scheduler.jobs:start_scheduler:41 - [Scheduler] Started. Full pipeline will run every 1 hour(s).
+2026-07-31 04:37:51 | INFO     | main:lifespan:25 - [Startup] INDCAD AI SEO Platform starting in 'development' environment.
+2026-07-31 04:37:51 | INFO     | app.scheduler.jobs:start_scheduler:41 - [Scheduler] Started. Full pipeline will run every 1 hour(s).
+2026-07-31 04:38:56 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] IRCC News: fetched=0 new=0 dup=0
+2026-07-31 04:39:00 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Canada.ca News: fetched=0 new=0 dup=0
+2026-07-31 04:39:01 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] CIC News: fetched=10 new=10 dup=0
+2026-07-31 04:39:08 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates: 404 Client Error: Not Found for url: https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates
+2026-07-31 04:39:08 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Ontario Immigration (OINP): fetched=0 new=0 dup=0
+2026-07-31 04:39:08 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Alberta Immigration (AAIP): fetched=20 new=20 dup=0
+2026-07-31 04:39:15 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.welcomebc.ca/news: 404 Client Error: Not Found for url: https://www.welcomebc.ca/news
+2026-07-31 04:39:15 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] BC PNP: fetched=0 new=0 dup=0
+2026-07-31 04:39:15 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Saskatchewan Immigrant Nominee Program: fetched=11 new=11 dup=0
+2026-07-31 04:39:22 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://immigratemanitoba.com/news/: 403 Client Error: Forbidden for url: https://immigratemanitoba.com/news/
+2026-07-31 04:39:22 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Manitoba Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 04:39:28 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://liveinnovascotia.com/news: 404 Client Error: Not Found for url: https://liveinnovascotia.com/news
+2026-07-31 04:39:28 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nova Scotia Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 04:39:29 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] PEI Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 04:39:37 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.gov.nl.ca/immigration/news/: 404 Client Error: Not Found for url: https://www.gov.nl.ca/immigration/news/
+2026-07-31 04:39:37 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Newfoundland and Labrador PNP: fetched=0 new=0 dup=0
+2026-07-31 04:39:43 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://yukon.ca/en/news: 403 Client Error: Forbidden for url: https://yukon.ca/en/news
+2026-07-31 04:39:43 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Yukon Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 04:39:52 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.immigratenwt.ca/news: 404 Client Error: Not Found for url: https://www.immigratenwt.ca/news
+2026-07-31 04:39:52 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Northwest Territories Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 04:39:58 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://gov.nu.ca/executive-and-intergovernmental-affairs/news: 403 Client Error: Forbidden for url: https://www.gov.nu.ca/executive-and-intergovernmental-affairs/news
+2026-07-31 04:39:58 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nunavut Immigration: fetched=0 new=0 dup=0
+2026-07-31 04:40:21 | INFO     | app.services.ai_content_writer:generate_article:64 - [AIContentWriter] Internal links applied: {'work permit': 1}
+2026-07-31 04:41:22 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated featured image for slug=canada-lmia-exempt-work-permit-update-employees -> generated_images/canada-lmia-exempt-work-permit-update-employees-featured.png
+2026-07-31 04:41:59 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated instagram image for slug=canada-lmia-exempt-work-permit-update-employees -> generated_images/canada-lmia-exempt-work-permit-update-employees-instagram.png
+2026-07-31 04:42:52 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated pinterest image for slug=canada-lmia-exempt-work-permit-update-employees -> generated_images/canada-lmia-exempt-work-permit-update-employees-pinterest.png
+2026-07-31 04:43:44 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated facebook_cover image for slug=canada-lmia-exempt-work-permit-update-employees -> generated_images/canada-lmia-exempt-work-permit-update-employees-facebook-cover.png
+2026-07-31 04:44:35 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated twitter image for slug=canada-lmia-exempt-work-permit-update-employees -> generated_images/canada-lmia-exempt-work-permit-update-employees-twitter.png
+2026-07-31 04:44:41 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2751 for image id=1
+2026-07-31 04:45:01 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2752 for image id=2
+2026-07-31 05:02:22 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2753 for image id=3
+2026-07-31 05:02:24 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2754 for image id=4
+2026-07-31 05:02:26 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2755 for image id=5
+2026-07-31 05:02:28 | INFO     | app.services.wordpress_client:publish_article:157 - [WordPress] create post id=2756 slug=canada-lmia-exempt-work-permit-update-employees status=draft
+2026-07-31 05:02:28 | INFO     | app.services.social_media:generate_for_article:81 - [SocialMedia] Prepared 2 social post(s) for article slug=canada-lmia-exempt-work-permit-update-employees
+2026-07-31 05:02:44 | INFO     | app.services.ai_content_writer:generate_article:64 - [AIContentWriter] Internal links applied: {'study permit': 1, 'work permit': 1}
+2026-07-31 05:03:53 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated featured image for slug=ircc-longer-wait-times-work-study-permits -> generated_images/ircc-longer-wait-times-work-study-permits-featured.png
+2026-07-31 05:04:11 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated instagram image for slug=ircc-longer-wait-times-work-study-permits -> generated_images/ircc-longer-wait-times-work-study-permits-instagram.png
+2026-07-31 05:05:11 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated pinterest image for slug=ircc-longer-wait-times-work-study-permits -> generated_images/ircc-longer-wait-times-work-study-permits-pinterest.png
+2026-07-31 05:06:05 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated facebook_cover image for slug=ircc-longer-wait-times-work-study-permits -> generated_images/ircc-longer-wait-times-work-study-permits-facebook-cover.png
+2026-07-31 05:07:02 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated twitter image for slug=ircc-longer-wait-times-work-study-permits -> generated_images/ircc-longer-wait-times-work-study-permits-twitter.png
+2026-07-31 05:07:05 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2757 for image id=6
+2026-07-31 05:07:07 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2758 for image id=7
+2026-07-31 05:07:10 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2759 for image id=8
+2026-07-31 05:07:12 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2760 for image id=9
+2026-07-31 05:07:14 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2761 for image id=10
+2026-07-31 05:07:15 | INFO     | app.services.wordpress_client:publish_article:157 - [WordPress] create post id=2762 slug=ircc-longer-wait-times-work-study-permits status=draft
+2026-07-31 05:07:15 | INFO     | app.services.social_media:generate_for_article:81 - [SocialMedia] Prepared 2 social post(s) for article slug=ircc-longer-wait-times-work-study-permits
+2026-07-31 05:08:51 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated featured image for slug=canadian-citizenship-michiganders -> generated_images/canadian-citizenship-michiganders-featured.png
+2026-07-31 05:09:31 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated instagram image for slug=canadian-citizenship-michiganders -> generated_images/canadian-citizenship-michiganders-instagram.png
+2026-07-31 05:10:22 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated pinterest image for slug=canadian-citizenship-michiganders -> generated_images/canadian-citizenship-michiganders-pinterest.png
+2026-07-31 05:11:21 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated facebook_cover image for slug=canadian-citizenship-michiganders -> generated_images/canadian-citizenship-michiganders-facebook-cover.png
+2026-07-31 05:12:58 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated twitter image for slug=canadian-citizenship-michiganders -> generated_images/canadian-citizenship-michiganders-twitter.png
+2026-07-31 05:13:01 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2763 for image id=11
+2026-07-31 05:13:03 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2764 for image id=12
+2026-07-31 05:13:06 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2765 for image id=13
+2026-07-31 05:13:08 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2766 for image id=14
+2026-07-31 05:13:10 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2767 for image id=15
+2026-07-31 05:13:11 | INFO     | app.services.wordpress_client:publish_article:157 - [WordPress] create post id=2768 slug=canadian-citizenship-michiganders status=draft
+2026-07-31 05:13:11 | INFO     | app.services.social_media:generate_for_article:81 - [SocialMedia] Prepared 2 social post(s) for article slug=canadian-citizenship-michiganders
+2026-07-31 05:13:29 | INFO     | app.services.ai_content_writer:generate_article:64 - [AIContentWriter] Internal links applied: {'study permit': 1}
+2026-07-31 05:14:21 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated featured image for slug=canada-tightens-financial-checks-study-permits -> generated_images/canada-tightens-financial-checks-study-permits-featured.png
+2026-07-31 05:14:56 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated instagram image for slug=canada-tightens-financial-checks-study-permits -> generated_images/canada-tightens-financial-checks-study-permits-instagram.png
+2026-07-31 05:15:44 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated pinterest image for slug=canada-tightens-financial-checks-study-permits -> generated_images/canada-tightens-financial-checks-study-permits-pinterest.png
+2026-07-31 05:16:32 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated facebook_cover image for slug=canada-tightens-financial-checks-study-permits -> generated_images/canada-tightens-financial-checks-study-permits-facebook-cover.png
+2026-07-31 05:17:22 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated twitter image for slug=canada-tightens-financial-checks-study-permits -> generated_images/canada-tightens-financial-checks-study-permits-twitter.png
+2026-07-31 05:17:27 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2769 for image id=20
+2026-07-31 05:17:29 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2770 for image id=16
+2026-07-31 05:17:31 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2771 for image id=17
+2026-07-31 05:17:34 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2772 for image id=18
+2026-07-31 05:17:37 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2773 for image id=19
+2026-07-31 05:17:38 | INFO     | app.services.wordpress_client:publish_article:157 - [WordPress] create post id=2774 slug=canada-tightens-financial-checks-study-permits status=draft
+2026-07-31 05:17:38 | INFO     | app.services.social_media:generate_for_article:81 - [SocialMedia] Prepared 2 social post(s) for article slug=canada-tightens-financial-checks-study-permits
+2026-07-31 05:18:45 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated featured image for slug=canadian-citizenship-by-descent-requirements -> generated_images/canadian-citizenship-by-descent-requirements-featured.png
+2026-07-31 05:19:26 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated instagram image for slug=canadian-citizenship-by-descent-requirements -> generated_images/canadian-citizenship-by-descent-requirements-instagram.png
+2026-07-31 05:20:16 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated pinterest image for slug=canadian-citizenship-by-descent-requirements -> generated_images/canadian-citizenship-by-descent-requirements-pinterest.png
+2026-07-31 05:21:15 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated facebook_cover image for slug=canadian-citizenship-by-descent-requirements -> generated_images/canadian-citizenship-by-descent-requirements-facebook-cover.png
+2026-07-31 05:22:10 | INFO     | app.services.image_generator:_generate_one:92 - [ImageGenerator] Generated twitter image for slug=canadian-citizenship-by-descent-requirements -> generated_images/canadian-citizenship-by-descent-requirements-twitter.png
+2026-07-31 05:22:13 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2775 for image id=21
+2026-07-31 05:22:15 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2776 for image id=22
+2026-07-31 05:22:18 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2777 for image id=23
+2026-07-31 05:22:20 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2778 for image id=24
+2026-07-31 05:22:23 | INFO     | app.services.wordpress_client:upload_media:57 - [WordPress] Uploaded media id=2779 for image id=25
+2026-07-31 05:22:24 | INFO     | app.services.wordpress_client:publish_article:157 - [WordPress] create post id=2780 slug=canadian-citizenship-by-descent-requirements status=draft
+2026-07-31 05:22:24 | INFO     | app.services.social_media:generate_for_article:81 - [SocialMedia] Prepared 2 social post(s) for article slug=canadian-citizenship-by-descent-requirements
+2026-07-31 14:37:56 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] IRCC News: fetched=0 new=0 dup=0
+2026-07-31 14:37:58 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Canada.ca News: fetched=0 new=0 dup=0
+2026-07-31 14:37:59 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] CIC News: fetched=10 new=1 dup=9
+2026-07-31 14:38:05 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates: 404 Client Error: Not Found for url: https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates
+2026-07-31 14:38:05 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Ontario Immigration (OINP): fetched=0 new=0 dup=0
+2026-07-31 14:38:06 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Alberta Immigration (AAIP): fetched=20 new=0 dup=20
+2026-07-31 14:38:12 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.welcomebc.ca/news: 404 Client Error: Not Found for url: https://www.welcomebc.ca/news
+2026-07-31 14:38:12 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] BC PNP: fetched=0 new=0 dup=0
+2026-07-31 14:38:13 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Saskatchewan Immigrant Nominee Program: fetched=11 new=0 dup=11
+2026-07-31 14:38:19 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://immigratemanitoba.com/news/: 403 Client Error: Forbidden for url: https://immigratemanitoba.com/news/
+2026-07-31 14:38:19 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Manitoba Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 14:38:26 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://liveinnovascotia.com/news: 404 Client Error: Not Found for url: https://liveinnovascotia.com/news
+2026-07-31 14:38:26 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nova Scotia Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 14:38:26 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] PEI Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 14:38:35 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.gov.nl.ca/immigration/news/: 404 Client Error: Not Found for url: https://www.gov.nl.ca/immigration/news/
+2026-07-31 14:38:35 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Newfoundland and Labrador PNP: fetched=0 new=0 dup=0
+2026-07-31 14:38:41 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://yukon.ca/en/news: 403 Client Error: Forbidden for url: https://yukon.ca/en/news
+2026-07-31 14:38:41 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Yukon Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 14:38:49 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.immigratenwt.ca/news: 404 Client Error: Not Found for url: https://www.immigratenwt.ca/news
+2026-07-31 14:38:49 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Northwest Territories Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 14:38:56 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://gov.nu.ca/executive-and-intergovernmental-affairs/news: 403 Client Error: Forbidden for url: https://www.gov.nu.ca/executive-and-intergovernmental-affairs/news
+2026-07-31 14:38:56 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nunavut Immigration: fetched=0 new=0 dup=0
+2026-07-31 14:39:09 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=6: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 14:39:21 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=7: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 14:39:33 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=8: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 14:39:44 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=9: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 14:39:55 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=10: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 19:37:54 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] IRCC News: fetched=0 new=0 dup=0
+2026-07-31 19:37:56 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Canada.ca News: fetched=0 new=0 dup=0
+2026-07-31 19:37:59 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] CIC News: fetched=10 new=1 dup=9
+2026-07-31 19:38:06 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates: 404 Client Error: Not Found for url: https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates
+2026-07-31 19:38:06 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Ontario Immigration (OINP): fetched=0 new=0 dup=0
+2026-07-31 19:38:06 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Alberta Immigration (AAIP): fetched=20 new=0 dup=20
+2026-07-31 19:38:13 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.welcomebc.ca/news: 404 Client Error: Not Found for url: https://www.welcomebc.ca/news
+2026-07-31 19:38:13 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] BC PNP: fetched=0 new=0 dup=0
+2026-07-31 19:38:13 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Saskatchewan Immigrant Nominee Program: fetched=11 new=0 dup=11
+2026-07-31 19:38:20 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://immigratemanitoba.com/news/: 403 Client Error: Forbidden for url: https://immigratemanitoba.com/news/
+2026-07-31 19:38:20 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Manitoba Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:38:26 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://liveinnovascotia.com/news: 404 Client Error: Not Found for url: https://liveinnovascotia.com/news
+2026-07-31 19:38:26 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nova Scotia Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:38:27 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] PEI Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:38:35 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.gov.nl.ca/immigration/news/: 404 Client Error: Not Found for url: https://www.gov.nl.ca/immigration/news/
+2026-07-31 19:38:35 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Newfoundland and Labrador PNP: fetched=0 new=0 dup=0
+2026-07-31 19:38:41 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://yukon.ca/en/news: 403 Client Error: Forbidden for url: https://yukon.ca/en/news
+2026-07-31 19:38:41 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Yukon Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:38:50 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.immigratenwt.ca/news: 404 Client Error: Not Found for url: https://www.immigratenwt.ca/news
+2026-07-31 19:38:50 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Northwest Territories Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:38:57 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://gov.nu.ca/executive-and-intergovernmental-affairs/news: 403 Client Error: Forbidden for url: https://www.gov.nu.ca/executive-and-intergovernmental-affairs/news
+2026-07-31 19:38:57 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nunavut Immigration: fetched=0 new=0 dup=0
+2026-07-31 19:39:09 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=11: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 19:39:20 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=12: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 19:39:25 | INFO     | main:lifespan:25 - [Startup] INDCAD AI SEO Platform starting in 'development' environment.
+2026-07-31 19:39:25 | INFO     | app.scheduler.jobs:start_scheduler:41 - [Scheduler] Started. Full pipeline will run every 1 hour(s).
+2026-07-31 19:40:04 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] IRCC News: fetched=0 new=0 dup=0
+2026-07-31 19:40:05 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Canada.ca News: fetched=0 new=0 dup=0
+2026-07-31 19:40:07 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] CIC News: fetched=10 new=0 dup=10
+2026-07-31 19:40:13 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates: 404 Client Error: Not Found for url: https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates
+2026-07-31 19:40:13 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Ontario Immigration (OINP): fetched=0 new=0 dup=0
+2026-07-31 19:40:13 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Alberta Immigration (AAIP): fetched=20 new=0 dup=20
+2026-07-31 19:40:20 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.welcomebc.ca/news: 404 Client Error: Not Found for url: https://www.welcomebc.ca/news
+2026-07-31 19:40:20 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] BC PNP: fetched=0 new=0 dup=0
+2026-07-31 19:40:20 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Saskatchewan Immigrant Nominee Program: fetched=11 new=0 dup=11
+2026-07-31 19:40:27 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://immigratemanitoba.com/news/: 403 Client Error: Forbidden for url: https://immigratemanitoba.com/news/
+2026-07-31 19:40:27 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Manitoba Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:40:33 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://liveinnovascotia.com/news: 404 Client Error: Not Found for url: https://liveinnovascotia.com/news
+2026-07-31 19:40:33 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nova Scotia Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:40:33 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] PEI Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:40:42 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.gov.nl.ca/immigration/news/: 404 Client Error: Not Found for url: https://www.gov.nl.ca/immigration/news/
+2026-07-31 19:40:42 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Newfoundland and Labrador PNP: fetched=0 new=0 dup=0
+2026-07-31 19:40:48 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://yukon.ca/en/news: 403 Client Error: Forbidden for url: https://yukon.ca/en/news
+2026-07-31 19:40:48 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Yukon Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:40:57 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.immigratenwt.ca/news: 404 Client Error: Not Found for url: https://www.immigratenwt.ca/news
+2026-07-31 19:40:57 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Northwest Territories Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:41:03 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://gov.nu.ca/executive-and-intergovernmental-affairs/news: 403 Client Error: Forbidden for url: https://www.gov.nu.ca/executive-and-intergovernmental-affairs/news
+2026-07-31 19:41:03 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nunavut Immigration: fetched=0 new=0 dup=0
+2026-07-31 19:41:15 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=13: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 19:41:26 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=14: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 19:41:47 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=15: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 19:41:47 | INFO     | app.services.content_extractor:extract:56 - [ContentExtractor] newspaper4k extraction insufficient for https://aaip.alberta.ca/eligibility-explorer, falling back to manual parse
+2026-07-31 19:41:58 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=17: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 19:51:14 | INFO     | main:lifespan:25 - [Startup] INDCAD AI SEO Platform starting in 'development' environment.
+2026-07-31 19:51:15 | INFO     | app.scheduler.jobs:start_scheduler:41 - [Scheduler] Started. Full pipeline will run every 1 hour(s).
+2026-07-31 19:51:47 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] IRCC News: fetched=0 new=0 dup=0
+2026-07-31 19:51:50 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Canada.ca News: fetched=0 new=0 dup=0
+2026-07-31 19:51:52 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] CIC News: fetched=10 new=0 dup=10
+2026-07-31 19:51:58 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates: 404 Client Error: Not Found for url: https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates
+2026-07-31 19:51:58 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Ontario Immigration (OINP): fetched=0 new=0 dup=0
+2026-07-31 19:51:59 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Alberta Immigration (AAIP): fetched=20 new=0 dup=20
+2026-07-31 19:52:05 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.welcomebc.ca/news: 404 Client Error: Not Found for url: https://www.welcomebc.ca/news
+2026-07-31 19:52:05 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] BC PNP: fetched=0 new=0 dup=0
+2026-07-31 19:52:06 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Saskatchewan Immigrant Nominee Program: fetched=11 new=0 dup=11
+2026-07-31 19:52:12 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://immigratemanitoba.com/news/: 403 Client Error: Forbidden for url: https://immigratemanitoba.com/news/
+2026-07-31 19:52:12 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Manitoba Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:52:19 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://liveinnovascotia.com/news: 404 Client Error: Not Found for url: https://liveinnovascotia.com/news
+2026-07-31 19:52:19 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nova Scotia Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:52:19 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] PEI Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:52:28 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.gov.nl.ca/immigration/news/: 404 Client Error: Not Found for url: https://www.gov.nl.ca/immigration/news/
+2026-07-31 19:52:28 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Newfoundland and Labrador PNP: fetched=0 new=0 dup=0
+2026-07-31 19:52:34 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://yukon.ca/en/news: 403 Client Error: Forbidden for url: https://yukon.ca/en/news
+2026-07-31 19:52:34 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Yukon Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:52:42 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.immigratenwt.ca/news: 404 Client Error: Not Found for url: https://www.immigratenwt.ca/news
+2026-07-31 19:52:42 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Northwest Territories Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 19:52:48 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://gov.nu.ca/executive-and-intergovernmental-affairs/news: 403 Client Error: Forbidden for url: https://www.gov.nu.ca/executive-and-intergovernmental-affairs/news
+2026-07-31 19:52:48 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nunavut Immigration: fetched=0 new=0 dup=0
+2026-07-31 19:52:50 | INFO     | app.services.content_extractor:extract:56 - [ContentExtractor] newspaper4k extraction insufficient for https://aaip.alberta.ca/eligibility-explorer, falling back to manual parse
+2026-07-31 19:52:50 | WARNING  | app.services.content_extractor:_extract_with_newspaper:95 - [ContentExtractor] newspaper4k failed for https://www.alberta.ca/system/files/jeti-aaip-fee-schedule.pdf: Article is binary data: https://www.alberta.ca/system/files/jeti-aaip-fee-schedule.pdf
+2026-07-31 19:52:50 | INFO     | app.services.content_extractor:extract:56 - [ContentExtractor] newspaper4k extraction insufficient for https://www.alberta.ca/system/files/jeti-aaip-fee-schedule.pdf, falling back to manual parse
+2026-07-31 19:53:04 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=19: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 19:53:04 | WARNING  | app.services.content_extractor:_extract_with_newspaper:95 - [ContentExtractor] newspaper4k failed for https://www.alberta.ca/system/files/im-aaip-fee-schedule-effective-2025-04-01.pdf: Article is binary data: https://www.alberta.ca/system/files/im-aaip-fee-schedule-effective-2025-04-01.pdf
+2026-07-31 19:53:04 | INFO     | app.services.content_extractor:extract:56 - [ContentExtractor] newspaper4k extraction insufficient for https://www.alberta.ca/system/files/im-aaip-fee-schedule-effective-2025-04-01.pdf, falling back to manual parse
+2026-07-31 19:53:22 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=21: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 20:14:06 | INFO     | main:lifespan:25 - [Startup] INDCAD AI SEO Platform starting in 'development' environment.
+2026-07-31 20:14:06 | INFO     | app.scheduler.jobs:start_scheduler:41 - [Scheduler] Started. Full pipeline will run every 1 hour(s).
+2026-07-31 20:15:06 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] IRCC News: fetched=0 new=0 dup=0
+2026-07-31 20:15:08 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Canada.ca News: fetched=0 new=0 dup=0
+2026-07-31 20:15:09 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] CIC News: fetched=10 new=0 dup=10
+2026-07-31 20:15:15 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates: 404 Client Error: Not Found for url: https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp-updates
+2026-07-31 20:15:15 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Ontario Immigration (OINP): fetched=0 new=0 dup=0
+2026-07-31 20:15:15 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Alberta Immigration (AAIP): fetched=20 new=0 dup=20
+2026-07-31 20:15:22 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.welcomebc.ca/news: 404 Client Error: Not Found for url: https://www.welcomebc.ca/news
+2026-07-31 20:15:22 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] BC PNP: fetched=0 new=0 dup=0
+2026-07-31 20:15:22 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Saskatchewan Immigrant Nominee Program: fetched=11 new=0 dup=11
+2026-07-31 20:15:29 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://immigratemanitoba.com/news/: 403 Client Error: Forbidden for url: https://immigratemanitoba.com/news/
+2026-07-31 20:15:29 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Manitoba Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 20:15:35 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://liveinnovascotia.com/news: 404 Client Error: Not Found for url: https://liveinnovascotia.com/news
+2026-07-31 20:15:35 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nova Scotia Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 20:15:36 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] PEI Provincial Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 20:15:45 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.gov.nl.ca/immigration/news/: 404 Client Error: Not Found for url: https://www.gov.nl.ca/immigration/news/
+2026-07-31 20:15:45 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Newfoundland and Labrador PNP: fetched=0 new=0 dup=0
+2026-07-31 20:15:51 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://yukon.ca/en/news: 403 Client Error: Forbidden for url: https://yukon.ca/en/news
+2026-07-31 20:15:51 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Yukon Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 20:15:59 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://www.immigratenwt.ca/news: 404 Client Error: Not Found for url: https://www.immigratenwt.ca/news
+2026-07-31 20:15:59 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Northwest Territories Nominee Program: fetched=0 new=0 dup=0
+2026-07-31 20:16:05 | WARNING  | app.utils.http_client:safe_get:102 - HTTP GET failed for https://gov.nu.ca/executive-and-intergovernmental-affairs/news: 403 Client Error: Forbidden for url: https://www.gov.nu.ca/executive-and-intergovernmental-affairs/news
+2026-07-31 20:16:05 | INFO     | app.services.news_collector:collect_all:63 - [NewsCollector] Nunavut Immigration: fetched=0 new=0 dup=0
+2026-07-31 20:16:06 | INFO     | app.services.content_extractor:extract:56 - [ContentExtractor] newspaper4k extraction insufficient for https://aaip.alberta.ca/eligibility-explorer, falling back to manual parse
+2026-07-31 20:16:07 | WARNING  | app.services.content_extractor:_extract_with_newspaper:95 - [ContentExtractor] newspaper4k failed for https://www.alberta.ca/system/files/jeti-aaip-fee-schedule.pdf: Article is binary data: https://www.alberta.ca/system/files/jeti-aaip-fee-schedule.pdf
+2026-07-31 20:16:07 | INFO     | app.services.content_extractor:extract:56 - [ContentExtractor] newspaper4k extraction insufficient for https://www.alberta.ca/system/files/jeti-aaip-fee-schedule.pdf, falling back to manual parse
+2026-07-31 20:16:07 | WARNING  | app.services.content_extractor:_extract_with_newspaper:95 - [ContentExtractor] newspaper4k failed for https://www.alberta.ca/system/files/im-aaip-fee-schedule-effective-2025-04-01.pdf: Article is binary data: https://www.alberta.ca/system/files/im-aaip-fee-schedule-effective-2025-04-01.pdf
+2026-07-31 20:16:07 | INFO     | app.services.content_extractor:extract:56 - [ContentExtractor] newspaper4k extraction insufficient for https://www.alberta.ca/system/files/im-aaip-fee-schedule-effective-2025-04-01.pdf, falling back to manual parse
+2026-07-31 20:16:07 | WARNING  | app.services.content_extractor:_extract_with_newspaper:95 - [ContentExtractor] newspaper4k failed for https://www.alberta.ca/system/files/im-worker-stream-expression-of-interest-points-grid.pdf: Article is binary data: https://www.alberta.ca/system/files/im-worker-stream-expression-of-interest-points-grid.pdf
+2026-07-31 20:16:07 | INFO     | app.services.content_extractor:extract:56 - [ContentExtractor] newspaper4k extraction insufficient for https://www.alberta.ca/system/files/im-worker-stream-expression-of-interest-points-grid.pdf, falling back to manual parse
+2026-07-31 20:16:20 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=22: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+2026-07-31 20:16:31 | ERROR    | app.scheduler.pipeline:_execute_pipeline:205 - [Pipeline] Failed processing news_article id=23: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}

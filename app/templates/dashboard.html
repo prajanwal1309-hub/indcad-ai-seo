@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{{ app_name }} · Dashboard</title>
+<style>
+  :root {
+    --bg: #0f172a; --panel: #111827; --panel2: #1f2937; --border: #374151;
+    --text: #e5e7eb; --muted: #9ca3af; --accent: #3b82f6; --green: #22c55e;
+    --yellow: #eab308; --red: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg); color: var(--text);
+  }
+  header {
+    padding: 20px 32px; border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  header h1 { font-size: 18px; margin: 0; }
+  header .env { color: var(--muted); font-size: 13px; }
+  .key-input { display: flex; gap: 8px; align-items: center; }
+  .key-input input {
+    background: var(--panel2); border: 1px solid var(--border); color: var(--text);
+    padding: 6px 10px; border-radius: 6px; font-size: 13px; width: 220px;
+  }
+  .key-input button {
+    background: var(--accent); border: none; color: white; padding: 7px 14px;
+    border-radius: 6px; font-size: 13px; cursor: pointer;
+  }
+  main { padding: 24px 32px; max-width: 1400px; margin: 0 auto; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 28px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px;
+  }
+  .card .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  .card .value { font-size: 28px; font-weight: 700; margin-top: 6px; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+  .dot.green { background: var(--green); } .dot.red { background: var(--red); } .dot.yellow { background: var(--yellow); }
+  section { margin-bottom: 28px; }
+  section h2 { font-size: 15px; margin: 0 0 12px; color: var(--text); }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; font-size: 13px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; background: var(--panel2); }
+  tr:last-child td { border-bottom: none; }
+  .badge { padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+  .badge.published, .badge.success, .badge.uploaded, .badge.generated { background: rgba(34,197,94,.15); color: var(--green); }
+  .badge.draft, .badge.ready, .badge.new, .badge.pending, .badge.queued { background: rgba(234,179,8,.15); color: var(--yellow); }
+  .badge.failed, .badge.error { background: rgba(239,68,68,.15); color: var(--red); }
+  .muted { color: var(--muted); }
+  .refresh-note { color: var(--muted); font-size: 12px; margin-top: 8px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>{{ app_name }}</h1>
+    <div class="env">Environment: {{ app_env }}</div>
+  </div>
+  <div class="key-input">
+    <input id="apiKey" type="password" placeholder="X-API-Key" />
+    <button onclick="saveKey()">Save & Refresh</button>
+  </div>
+</header>
+
+<main>
+  <div class="cards" id="statusCards"></div>
+
+  <section>
+    <h2>Today's Articles</h2>
+    <div class="two-col">
+      <div>
+        <table id="articlesTable">
+          <thead><tr><th>Title</th><th>Category</th><th>Status</th><th>Created</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div>
+        <h2 style="margin-top:0;">Recent Jobs</h2>
+        <table id="jobsTable">
+          <thead><tr><th>Job</th><th>Status</th><th>Fetched</th><th>Generated</th><th>Published</th><th>Failed</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Recent Logs</h2>
+    <table id="logsTable">
+      <thead><tr><th>Time</th><th>Level</th><th>Module</th><th>Message</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="refresh-note">Auto-refreshes every 30 seconds.</div>
+  </section>
+</main>
+
+<script>
+function getKey() { return localStorage.getItem('indcad_api_key') || ''; }
+function saveKey() {
+  const val = document.getElementById('apiKey').value;
+  localStorage.setItem('indcad_api_key', val);
+  loadAll();
+}
+document.getElementById('apiKey').value = getKey();
+
+async function apiGet(path) {
+  const res = await fetch(path, { headers: { 'X-API-Key': getKey() } });
+  if (!res.ok) throw new Error(`${path} -> HTTP ${res.status}`);
+  return res.json();
+}
+
+function badge(status) {
+  const s = (status || '').toLowerCase();
+  return `<span class="badge ${s}">${status}</span>`;
+}
+
+function fmtDate(iso) {
+  if (!iso) return '-';
+  const d = new Date(iso);
+  return d.toLocaleString();
+}
+
+async function loadStatus() {
+  const s = await apiGet('/status');
+  const cards = [
+    ['Database', s.database_connected ? 'Connected' : 'Down', s.database_connected ? 'green' : 'red'],
+    ['Scheduler', s.scheduler_running ? 'Running' : (s.scheduler_enabled ? 'Idle' : 'Disabled'), s.scheduler_running ? 'green' : 'yellow'],
+    ['OpenAI', s.openai_configured ? 'Configured' : 'Not set', s.openai_configured ? 'green' : 'red'],
+    ['WordPress', s.wordpress_configured ? 'Configured' : 'Not set', s.wordpress_configured ? 'green' : 'red'],
+    ['Search Console', s.gsc_configured ? 'Configured' : 'Not set', s.gsc_configured ? 'green' : 'yellow'],
+    ['Articles Today', s.articles_today, 'green'],
+    ['Published Today', s.published_today, 'green'],
+    ['Pending Today', s.pending_today, 'yellow'],
+    ['Failed Today', s.failed_today, 'red'],
+  ];
+  document.getElementById('statusCards').innerHTML = cards.map(([label, value, dot]) => `
+    <div class="card">
+      <div class="label">${label}</div>
+      <div class="value"><span class="dot ${dot}"></span>${value}</div>
+    </div>
+  `).join('');
+}
+
+async function loadArticles() {
+  const data = await apiGet('/articles?limit=15');
+  document.querySelector('#articlesTable tbody').innerHTML = data.items.map(a => `
+    <tr>
+      <td>${a.seo_title}</td>
+      <td class="muted">${a.category || '-'}</td>
+      <td>${badge(a.status)}</td>
+      <td class="muted">${fmtDate(a.created_at)}</td>
+    </tr>
+  `).join('') || '<tr><td colspan="4" class="muted">No articles yet.</td></tr>';
+}
+
+async function loadJobs() {
+  const data = await apiGet('/jobs?limit=10');
+  document.querySelector('#jobsTable tbody').innerHTML = data.items.map(j => `
+    <tr>
+      <td>${j.job_name}</td>
+      <td>${badge(j.status)}</td>
+      <td>${j.articles_fetched}</td>
+      <td>${j.articles_generated}</td>
+      <td>${j.articles_published}</td>
+      <td>${j.articles_failed}</td>
+    </tr>
+  `).join('') || '<tr><td colspan="6" class="muted">No jobs run yet.</td></tr>';
+}
+
+async function loadLogs() {
+  const data = await apiGet('/logs?limit=25');
+  document.querySelector('#logsTable tbody').innerHTML = data.items.map(l => `
+    <tr>
+      <td class="muted">${fmtDate(l.created_at)}</td>
+      <td>${badge(l.level)}</td>
+      <td class="muted">${l.module}</td>
+      <td>${l.message}</td>
+    </tr>
+  `).join('') || '<tr><td colspan="4" class="muted">No logs yet.</td></tr>';
+}
+
+async function loadAll() {
+  try {
+    await Promise.all([loadStatus(), loadArticles(), loadJobs(), loadLogs()]);
+  } catch (err) {
+    console.error('Dashboard load failed:', err);
+  }
+}
+
+loadAll();
+setInterval(loadAll, 30000);
+</script>
+</body>
+</html>
